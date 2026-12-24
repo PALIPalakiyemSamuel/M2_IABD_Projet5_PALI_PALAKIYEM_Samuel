@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Datasets (trop volumineux)
+datasets/
+*.tif
+*.jpg
+*.png
+!outputs/*.png
+
+# Environnement
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

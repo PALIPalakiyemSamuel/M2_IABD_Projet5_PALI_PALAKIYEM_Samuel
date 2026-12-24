@@ -1,0 +1,91 @@
+[
+    {
+        "project_id": 5,
+        "dataset_name": "BCCD",
+        "dataset_root": "datasets\\BCCD_Dataset-master\\BCCD\\JPEGImages",
+        "n_images": 364,
+        "extensions": [
+            ".jpg"
+        ],
+        "first_image_dtype": "uint8",
+        "first_image_shape": [
+            480,
+            640,
+            3
+        ],
+        "resolution_mode": [
+            640,
+            480
+        ],
+        "mean_luminance": 182.07,
+        "std_contrast": 20.91,
+        "n_unreadable_in_sample": 0,
+        "sha256_sample_16": {
+            "BloodImage_00000.jpg": "e1dcc488889acba2",
+            "BloodImage_00001.jpg": "791ac5f11494bb9c",
+            "BloodImage_00002.jpg": "5d2b7aec254e5442",
+            "BloodImage_00003.jpg": "3098554473a00586",
+            "BloodImage_00004.jpg": "72c2d29469396fee"
+        },
+        "audit_status": "VERIFIED"
+    },
+    {
+        "project_id": 5,
+        "dataset_name": "BBBC038v1",
+        "dataset_root": "datasets\\stage1_train",
+        "n_images": 670,
+        "extensions": [
+            ".png"
+        ],
+        "first_image_dtype": "uint8",
+        "first_image_shape": [
+            256,
+            256,
+            4
+        ],
+        "resolution_mode": [
+            256,
+            256
+        ],
+        "mean_luminance": 50.69,
+        "std_contrast": 19.37,
+        "n_unreadable_in_sample": 0,
+        "sha256_sample_16": {
+            "00071198d059ba7f5914a526d124d28e6d010c92466da21d4a04cd5413362552.png": "e837ea0f851b62ea",
+            "003cee89357d9fe13516167fd67b609a164651b21934585648c740d2c3d86dc1.png": "e0178985421befce",
+            "00ae65c1c6631ae6f2be1a449902976e6eb8483bf6b0740d00530220832c6d3e.png": "a89f4931f9ee3cd0",
+            "0121d6759c5adb290c8e828fc882f37dfaf3663ec885c663859948c154a443ed.png": "1454196a98430eb5",
+            "01d44a26f6680c42ba94c9bc6339228579a95d0e2695b149b7cc0c9592b21baf.png": "879dcc79fb82db4e"
+        },
+        "audit_status": "VERIFIED"
+    },
+    {
+        "project_id": 5,
+        "dataset_name": "CellTrackingChallenge-DIC-C2DH-HeLa",
+        "dataset_root": "datasets\\DIC-C2DH-HeLa\\01",
+        "n_images": 84,
+        "extensions": [
+            ".tif"
+        ],
+        "first_image_dtype": "uint8",
+        "first_image_shape": [
+            512,
+            512
+        ],
+        "resolution_mode": [
+            512,
+            512
+        ],
+        "mean_luminance": 119.3,
+        "std_contrast": 10.37,
+        "n_unreadable_in_sample": 0,
+        "sha256_sample_16": {
+            "t000.tif": "8aac389f9513071f",
+            "t001.tif": "9b76834fca6bb4e5",
+            "t002.tif": "b269ef4cda9180ca",
+            "t003.tif": "db0f472461a76e25",
+            "t004.tif": "a704aa609e82636a"
+        },
+        "audit_status": "VERIFIED"
+    }
+]
